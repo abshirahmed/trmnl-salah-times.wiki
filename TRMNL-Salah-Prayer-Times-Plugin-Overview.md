@@ -1,5 +1,3 @@
-# TRMNL Salah Prayer Times Plugin Overview
-
 The TRMNL Salah Prayer Times Plugin is an elegant, serverless application designed to display Islamic prayer times on TRMNL e-ink devices. It provides a distraction-free experience for users seeking accurate prayer schedules, next prayer countdowns, and Hijri date information directly on their e-ink displays. This custom plugin is built to seamlessly integrate with the TRMNL ecosystem, adhering to its design guidelines for optimal readability and a beautiful aesthetic.
 
 ## Key Features
